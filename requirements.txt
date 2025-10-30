@@ -1,0 +1,13 @@
+# requirements.txt
+torch>=1.13.0
+torchvision
+numpy
+opencv-python
+pyyaml
+tqdm
+matplotlib
+scikit-learn
+tensorboard
+open3d
+spconv-cu113==2.1.21  # replace with matching spconv build for your CUDA/PyTorch
+numba
